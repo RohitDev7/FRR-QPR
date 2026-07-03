@@ -1,0 +1,183 @@
+.qpr-body {
+    flex: 1;
+    padding: 0;
+}
+
+.qpr-row {
+    min-height: 100vh;
+    margin: 0;
+}
+
+.qpr-left-col {
+    position: relative;
+    overflow: hidden;
+    background-color: #1e3a8a;
+    display: flex;
+    align-items: center;
+    padding: 64px 60px;
+    min-height: 520px;
+    justify-content: center;
+}
+
+.qpr-waves {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.qpr-left-content {
+    position: relative;
+    z-index: 1;
+    color: #ffffff;
+    max-width: 700px;
+}
+
+.qpr-left-content h1 {
+    font-size: 34px;
+    font-weight: 800;
+    line-height: 1.25;
+    margin-bottom: 20px;
+}
+
+.qpr-left-content p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #dbeafe;
+    margin: 0;
+}
+
+/* Right col-6 */
+.qpr-right-col {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 24px;
+}
+
+.qpr-form {
+    width: 100%;
+    max-width: 800px;
+}
+
+.qpr-form-group {
+    margin-bottom: 20px;
+}
+
+.qpr-form-group label {
+    font-size: 14px;
+    font-weight: 500;
+    color: #1f2937;
+    margin-bottom: 6px;
+}
+
+.qpr-input-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #f3f4f6;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 4px 12px;
+}
+
+.qpr-input-wrap .qpr-icon {
+    color: #9ca3af;
+    font-size: 14px;
+}
+
+.qpr-input-wrap .form-control {
+    border: none;
+    background: transparent;
+    box-shadow: none;
+    padding: 8px 4px;
+    font-size: 14px;
+}
+
+.qpr-input-wrap .form-control:focus {
+    box-shadow: none;
+    background: transparent;
+}
+
+/* Captcha */
+.qpr-captcha {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid #e5e7eb;
+    border-radius: 6px;
+    padding: 10px 14px;
+    background: #f9fafb;
+    margin-bottom: 20px;
+}
+
+.qpr-captcha .form-check-label {
+    font-size: 14px;
+    color: #374151;
+}
+
+.qpr-recaptcha-label {
+    text-align: right;
+    line-height: 1.2;
+}
+
+.qpr-recaptcha-label div:first-child {
+    font-size: 10px;
+    color: #9ca3af;
+}
+
+.qpr-recaptcha-label div:last-child {
+    font-size: 9px;
+    color: #d1d5db;
+}
+
+/* Button */
+.qpr-login-btn {
+    width: 100%;
+    background-color: #172554;
+    border-color: #172554;
+    font-weight: 600;
+    font-size: 14px;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 16px;
+}
+
+.qpr-login-btn:hover {
+    background-color: #1e3a8a;
+    border-color: #1e3a8a;
+}
+
+.qpr-signup-text {
+    text-align: center;
+    font-size: 16px;
+    color: #4b5563;
+    margin-top: 25px;
+}
+
+.qpr-signup-text a {
+    color: #1d4ed8;
+    font-weight: 500;
+    text-decoration: underline;
+}
+
+.qpr-btn-col {
+    margin-top: 25px;
+}
+
+
+/* ===== Responsive ===== */
+@media (max-width: 767px) {
+    .qpr-left-col {
+        padding: 40px 24px;
+        min-height: 320px;
+    }
+
+    .qpr-left-content h1 {
+        font-size: 26px;
+    }
+
+    .qpr-right-col {
+        padding: 32px 20px;
+    }
+}

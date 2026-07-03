@@ -1,0 +1,34 @@
+.navbar-container {
+    background-color: #23336C;
+    padding: 15px;
+    z-index: 9;
+    position: relative;
+    box-shadow: 2px 0 12px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+}
+.navbar-container.auth-navbar {
+    background-color: #fff;
+}
+
+.navbar-container .navbar-logo {
+    width: 100%;
+    max-width: 250px;
+    background: #fff;
+    padding: 5px;
+    border-radius: 5px;
+}
+.navbar-container .navbar-logo img {
+    width: 100%;
+    max-width: 250px;
+}
+
+.navbar-container .navbar-logo.text-end img {
+    width: 100%;
+    max-width: 200px;
+}
+
+.navbar-logo.text-end {
+    max-width: max-content;
+    margin-left: auto;
+}
