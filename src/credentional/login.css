@@ -4,8 +4,8 @@
 }
 
 .qpr-row {
-    min-height: 100vh;
-    margin: 0;
+    min-height: calc(100vh - 93px);
+    display: flex;
 }
 
 .qpr-left-col {
@@ -90,7 +90,9 @@
     border: none;
     background: transparent;
     box-shadow: none;
-    padding: 8px 4px;
+    border: 0;
+    height: 44px;
+    padding-left: 25px;
     font-size: 14px;
 }
 
@@ -165,7 +167,234 @@
     margin-top: 25px;
 }
 
+/* reCAPTCHA Styles */
+.qpr-captcha-wrapper {
+    margin: 20px 0 10px 0;
+}
 
+.qpr-captcha-box {
+    display: flex;
+    align-items: center;
+    background: #f9f9f9;
+    border: 1px solid #d3d3d3;
+    border-radius: 4px;
+    padding: 12px 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.qpr-captcha-box:hover {
+    border-color: #b3b3b3;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.qpr-captcha-checkbox {
+    position: relative;
+    margin-right: 12px;
+}
+
+.qpr-captcha-checkbox input[type="checkbox"] {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    accent-color: #4285f4;
+}
+
+.qpr-captcha-text {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.qpr-captcha-text span {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.qpr-captcha-logo img {
+    height: 28px;
+    width: auto;
+}
+
+.qpr-captcha-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #888;
+}
+
+.qpr-captcha-footer span {
+    color: #888;
+}
+
+.qpr-captcha-footer .qpr-captcha-separator {
+    margin: 0 2px;
+}
+
+/* Form Label Styles */
+.qpr-form-group .form-label {
+    font-weight: 500;
+    color: #333;
+    margin-bottom: 6px;
+    font-size: 14px;
+}
+
+/* Input Wrap Styles */
+.qpr-input-wrap {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.qpr-input-wrap .qpr-icon {
+    position: absolute;
+    left: 12px;
+    color: #888;
+    font-size: 18px;
+}
+
+.qpr-input-wrap .qpr-icon svg {
+    position: relative;
+    top: -2px;
+}
+
+.qpr-input-wrap .form-control:focus {
+    border-color: #4285f4;
+    box-shadow: 0 0 0 0.2rem rgba(66, 133, 244, 0.25);
+}
+
+/* Login Button */
+.qpr-login-btn {
+    width: 100%;
+    padding: 12px;
+    font-weight: 600;
+    background: #4285f4;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    margin-top: 10px;
+    transition: all 0.3s;
+}
+
+.qpr-login-btn:hover {
+    background: #3367d6;
+    transform: translateY(-1px);
+    box-shadow: 0 4px 12px rgba(66, 133, 244, 0.3);
+}
+
+/* Signup Text */
+.qpr-signup-text {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #555;
+}
+
+.qpr-signup-text a {
+    color: #4285f4;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.qpr-signup-text a:hover {
+    text-decoration: underline;
+}
+
+/* Form Group Margin */
+.qpr-form-group {
+    margin-bottom: 20px;
+}
+
+/* reCAPTCHA Styles */
+.qpr-captcha-wrapper {
+    margin: 20px 0 10px 0;
+}
+
+.qpr-captcha-box {
+    display: flex;
+    align-items: center;
+    background: #f9f9f9;
+    border: 1px solid #d3d3d3;
+    border-radius: 4px;
+    padding: 12px 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.qpr-captcha-box:hover {
+    border-color: #b3b3b3;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.qpr-captcha-checkbox {
+    position: relative;
+    margin-right: 12px;
+    top: 3px;
+}
+
+.qpr-captcha-checkbox input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+    accent-color: #4285f4;
+}
+
+.qpr-captcha-text {
+    flex: 1;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.qpr-captcha-text span {
+    font-size: 14px;
+    color: #333;
+    font-weight: 500;
+}
+
+.qpr-captcha-logo img {
+    height: 28px;
+    width: auto;
+}
+
+.qpr-captcha-footer {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 4px;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #888;
+}
+
+.qpr-captcha-footer span {
+    color: #888;
+}
+
+.qpr-captcha-footer .qpr-captcha-separator {
+    margin: 0 2px;
+}
+
+
+/* Responsive */
+@media (max-width: 768px) {
+    .qpr-captcha-box {
+        padding: 10px 12px;
+    }
+    
+    .qpr-captcha-text span {
+        font-size: 13px;
+    }
+    
+    .qpr-input-wrap .form-control {
+        height: 40px;
+        font-size: 13px;
+    }
+}
 /* ===== Responsive ===== */
 @media (max-width: 767px) {
     .qpr-left-col {
